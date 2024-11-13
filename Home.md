@@ -15,4 +15,4 @@
 1. 웹 계층 : @WebMvcTest, MockMvc 활용
 2. 애플리케이션 계층 : 단위 테스트
 3. 영속성 계층 : @DataJpaTest
-4. 통합 테스트 : @SpringBootTest, @TestRestTemaplte 또는 @WebTestClient
+4. 통합 테스트 : @SpringBootTest, TestRestTemaplte 또는 WebTestClient
